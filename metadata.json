@@ -1,0 +1,6 @@
+{
+  "name": "NeuroDrift",
+  "description": "An interactive 3D biophysical brain digital twin modeling neurodegeneration trajectories, disease susceptibility, onset site prediction, and neurotransmitter-driven tumor expansion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
